@@ -1,3 +1,4 @@
+// __ANTIGRAVITY_ZH_CN_PATCH__
 const TRANSLATIONS = {
   // Sidebar Tabs
   "Account": "账户",
@@ -65,7 +66,7 @@ const TRANSLATIONS = {
   "Controls whether terminal commands require your approval before running.": "控制终端命令在运行前是否需要您的批准。",
   "Agent will always ask to review in strict mode.": "在严格模式下，Agent 将始终请求您的审查。",
   "Sandbox Allow Network": "沙盒网络访问",
-  "When enabled, sandboxed commands are allowed to make network requests.": "启用后，沙盒中的命令将被允许发起 network 请求。",
+  "When enabled, sandboxed commands are allowed to make network requests.": "启用后，沙盒中的命令将被允许发起网络请求。",
   "Enable Shell Integration": "启用终端 Shell 集成",
   "When enabled, Agent will use IDE's shell integration to detect and report terminal command execution.": "启用后，Agent 将使用 IDE 的 Shell 集成来检测并报告终端命令的执行情况。",
   "File Access": "文件访问",
@@ -73,7 +74,7 @@ const TRANSLATIONS = {
   "Allows the agent to access files outside of your current workspace.": "允许 Agent 访问当前工作区之外的文件。",
   "Agent cannot modify files outside of the workspace in strict mode.": "在严格模式下，Agent 无法修改工作区之外的文件。",
   "Auto-Open Edited Files": "自动打开已编辑文件",
-  "Open files in the background if Agent creates or edits them": "如果 Agent 创建 or 编辑了文件，则在后台自动打开这些文件",
+  "Open files in the background if Agent creates or edits them": "如果 Agent 创建或编辑了文件，则在后台自动打开这些文件",
   "Automation": "自动化",
   "Agent Auto-Fix Lints": "Agent 自动修复 Lint 错误",
   "When enabled, Agent is given awareness of lint errors created by its edits and may fix them without explicit user prompting.": "启用后，Agent 将感知其编辑所产生的 Lint 错误，并在无需用户显式提示的情况下尝试自动修复。",
@@ -98,7 +99,7 @@ const TRANSLATIONS = {
   "Paths the agent can modify.": "Agent 被允许创建或修改的文件或目录路径。",
   "Advanced Command Access": "高级终端命令控制",
   "Terminal Commands": "终端命令清单",
-  "Terminal commands the agent can execute.": "Agent 被允许执行 of 终端命令清单。",
+  "Terminal commands the agent can execute.": "Agent 可以执行的终端命令列表。",
   "Commands Outside Sandbox": "沙盒外运行命令",
   "Commands the agent can run outside the sandbox.": "Agent 被允许在沙盒外运行的特定命令。",
   "MCP Tools": "MCP 工具/服务",
@@ -107,7 +108,7 @@ const TRANSLATIONS = {
   "Read URLs": "读取网页 URL",
   "URLs the agent can read or open in the browser.": "Agent 被允许读取或在浏览器中打开的网页 URL 模式。",
   "Execute URLs": "操作网页 URL",
-  "URLs the agent can actuate on using the browser.": "Agent 被允许在浏览器中进行交互 and 操作的网页 URL 模式。",
+  "URLs the agent can actuate on using the browser.": "Agent 被允许在浏览器中进行交互和操作的网页 URL 模式。",
 
   // Common UI Button & Placeholders
   "Type to search...": "输入以搜索...",
@@ -179,7 +180,7 @@ const TRANSLATIONS = {
   "Refreshing...": "正在刷新...",
   "Default Customizations": "默认自定义",
   "Configure default behaviors, skills, and MCP servers.": "配置默认行为、智能技能和 MCP 服务器。",
-  "The breakdown below shows token usage from customizations like skills, rules, and MCP. If the budget is exceeded, large customizations will be truncated automatically.": "下方明细显示了技能、规则 and MCP 等自定义配置 of Token 使用量。如果超出预算，大型自定义项将被自动截断。",
+  "The breakdown below shows token usage from customizations like skills, rules, and MCP. If the budget is exceeded, large customizations will be truncated automatically.": "下方明细显示了技能、规则和 MCP 等自定义配置的 Token 使用量。如果超出预算，大型自定义项将被自动截断。",
   "Customization token budget exceeded. Large customizations will be truncated.": "已超出自定义 Token 预算。大型自定义项将被自动截断。",
   "of the customization budget is available.": "的自定义预算可用。",
   "% of the customization budget is available.": "% 的自定义预算可用。",
@@ -224,7 +225,7 @@ const TRANSLATIONS = {
   "Marketplace Item URL": "应用市场商品 URL",
   "Changes the base URL on each extension page. You must restart Antigravity to use the new marketplace after changing this value.": "更改每个插件页面的基准 URL。您必须重新启动 Antigravity 才能应用新的应用市场。",
   "Marketplace Gallery URL": "应用市场目录 URL",
-  "Changes the base URL for marketplace search results. You must restart Antigravity to use the new marketplace after changing this value.": "更改应用市场搜索结果 of 基准 URL。您必须重新启动 Antigravity 才能应用新的应用市场。",
+  "Changes the base URL for marketplace search results. You must restart Antigravity to use the new marketplace after changing this value.": "更改应用市场搜索结果的基准 URL。您必须重新启动 Antigravity 才能应用新的应用市场。",
   "Selection Actions": "选择操作",
   "UI Actions": "界面操作",
   "To modify editor settings, open Settings within the editor window.": "若要修改编辑器设置，请在编辑器窗口中打开“设置”。",
@@ -239,7 +240,7 @@ const TRANSLATIONS = {
   "Network Access Rules": "网络访问规则",
   "Configure allowed and denied URLs for reading.": "配置允许或拒绝的网页读取 URL。",
   "Manage project folders, agent settings, and permissions.": "管理项目文件夹、Agent 设置和权限。",
-  "Choose a predefined security preset for the agent. This controls terminal auto-execution policy, and file access policy.": "为 Agent 选择预定义的安全预设。这控制了终端自动执行策略 and 文件访问策略。",
+  "Choose a predefined security preset for the agent. This controls terminal auto-execution policy, and file access policy.": "为 Agent 选择预定义的安全预设。这会控制终端自动执行策略和文件访问策略。",
   "Security Preset": "安全预设",
   "Default": "默认",
   "Full machine": "整机访问",
@@ -250,7 +251,7 @@ const TRANSLATIONS = {
   "Requires manual review for all terminal commands and file accesses outside of the working folders.": "对工作区文件夹之外的所有终端命令和文件访问需要手动审查。",
   "All terminal commands require review. The agent can read or write to any file in the machine.": "所有终端命令都需要审查。Agent 可以读取或写入计算机上的任何文件。",
   "Disables all safety barriers for maximal iteration velocity.": "禁用所有安全屏障以获得最大迭代速度。",
-  "Useful for typical development with an emphasis on security. It prioritizes safety over speed by requiring manual approval for all terminal commands and files outside the project directory.": "适用于侧重安全的典型开发。通过对项目目录外的所有终端命令 and 文件进行手动批准，将安全置于速度之上。",
+  "Useful for typical development with an emphasis on security. It prioritizes safety over speed by requiring manual approval for all terminal commands and files outside the project directory.": "适用于侧重安全的典型开发。通过对所有终端命令和项目目录外的文件进行手动批准，将安全置于速度之上。",
   "Useful for tasks that require file access across your full machine. The agent has full read and write access to all local files, but all proposed terminal commands require manual review and approval before running.": "适用于需要访问整机文件的任务。Agent 拥有对所有本地文件的完整读写访问权限，但所有提议的终端命令在运行前都需要手动审查和批准。",
   "A high-risk mode that disables all safety barriers. The agent operates with full system access, auto-executes all terminal commands, and reads or writes to all local files without review prompts.": "禁用所有安全屏障的高风险模式。Agent 以完全系统访问权限运行，自动执行所有终端命令，并读写所有本地文件而无需审查提示。",
   
@@ -332,7 +333,7 @@ const TRANSLATIONS = {
   "Save rule to always allow using this MCP tool?": "是否保存规则以始终允许使用此 MCP 工具？",
   "Save rule to always allow access to this resource?": "是否保存规则以始终允许访问此资源？",
 
-  "Confirm the command is safe to run outside of the sandbox with full network and disk access.": "请确认该命令在沙盒外运行是安全的（拥有完全的网络 and 磁盘访问权限）。",
+  "Confirm the command is safe to run outside of the sandbox with full network and disk access.": "请确认该命令在沙盒外运行是安全的（拥有完整的网络和磁盘访问权限）。",
 
   // Prompt options
   "Yes, allow this time": "是的，仅允许这一次",
@@ -385,51 +386,16 @@ const TRANSLATIONS = {
   "Reset Zoom": "重置缩放"
 };
 
-electron_1.contextBridge.exposeInMainWorld('__CHINESE_TRANSLATIONS__', TRANSLATIONS);
+try {
+  require('electron').contextBridge.exposeInMainWorld('__CHINESE_TRANSLATIONS__', TRANSLATIONS);
+} catch (err) {
+  console.error('[Preload] Failed to expose Chinese translations:', err);
+}
 
 const injectReactHook = () => {
   const scriptContent = `
   (function() {
     const TRANSLATIONS = ${JSON.stringify(TRANSLATIONS)};
-    
-    // Load Dynamic Dictionary from LocalStorage
-    let DYNAMIC_DICT = {};
-    try {
-      const stored = localStorage.getItem('__ANTIGRAVITY_DYNAMIC_DICT__');
-      if (stored) {
-        DYNAMIC_DICT = JSON.parse(stored);
-      }
-    } catch(e) {}
-
-    const saveDynamicDict = () => {
-      try {
-        localStorage.setItem('__ANTIGRAVITY_DYNAMIC_DICT__', JSON.stringify(DYNAMIC_DICT));
-      } catch(e) {}
-    };
-
-    const pendingFetches = new Set();
-    const fetchTranslation = (text) => {
-      if (pendingFetches.has(text)) return;
-      pendingFetches.add(text);
-      
-      const url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-CN&dt=t&q=" + encodeURIComponent(text);
-      fetch(url).then(res => res.json()).then(data => {
-        if (data && data[0] && data[0][0] && data[0][0][0]) {
-          const zh = data[0][0][0];
-          DYNAMIC_DICT[text] = zh;
-          saveDynamicDict();
-          console.log('[AutoTranslate] Successfully translated:', text, '->', zh);
-        }
-      }).catch(err => {
-        console.error('[AutoTranslate] Fetch error:', err);
-      });
-    };
-
-    const isEnglishUIString = (str) => {
-      if (str.length < 3) return false;
-      const alphaChars = (str.match(/[a-zA-Z]/g) || []).length;
-      return alphaChars > (str.length * 0.5);
-    };
     
     const translate = (str) => {
       if (typeof str !== 'string') return str;
@@ -594,6 +560,64 @@ const injectReactHook = () => {
       }
       
       console.log('[ReactHook] DOM Text Interception active.');
+
+      // Translate text added after the initial React render.
+      const domObserver = new MutationObserver((mutations) => {
+        mutations.forEach(mut => {
+          if (mut.type === 'childList') {
+            mut.addedNodes.forEach(node => {
+              if (node.nodeType === Node.TEXT_NODE) {
+                const translated = translate(node.nodeValue);
+                if (translated !== undefined && translated !== node.nodeValue) {
+                  node.nodeValue = translated;
+                }
+              } else if (node.nodeType === Node.ELEMENT_NODE) {
+                const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT, null, false);
+                let textNode;
+                while ((textNode = walker.nextNode())) {
+                  const translated = translate(textNode.nodeValue);
+                  if (translated !== undefined && translated !== textNode.nodeValue) {
+                    textNode.nodeValue = translated;
+                  }
+                }
+
+                if ((node.tagName === 'INPUT' || node.tagName === 'TEXTAREA') && node.placeholder) {
+                  const translated = translate(node.placeholder);
+                  if (translated !== undefined) node.placeholder = translated;
+                }
+                node.querySelectorAll('input[placeholder], textarea[placeholder]').forEach(input => {
+                  const translated = translate(input.placeholder);
+                  if (translated !== undefined) input.placeholder = translated;
+                });
+              }
+            });
+          } else if (mut.type === 'characterData') {
+            const translated = translate(mut.target.nodeValue);
+            if (translated !== undefined && translated !== mut.target.nodeValue) {
+              mut.target.nodeValue = translated;
+            }
+          }
+        });
+      });
+
+      const startObserver = () => {
+        if (!document.body) {
+          setTimeout(startObserver, 100);
+          return;
+        }
+
+        domObserver.observe(document.body, { childList: true, subtree: true, characterData: true });
+        const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null, false);
+        let textNode;
+        while ((textNode = walker.nextNode())) {
+          const translated = translate(textNode.nodeValue);
+          if (translated !== undefined && translated !== textNode.nodeValue) {
+            textNode.nodeValue = translated;
+          }
+        }
+        console.log('[ReactHook] DOM MutationObserver fallback started.');
+      };
+      startObserver();
     } catch(err) {
       console.error('[ReactHook] Failed to patch DOM text', err);
     }
@@ -602,24 +626,28 @@ const injectReactHook = () => {
   `;
 
   const runInjection = () => {
-    if (document.documentElement) {
-      const script = document.createElement('script');
-      script.textContent = scriptContent;
-      document.documentElement.appendChild(script);
-      script.remove();
-      console.log('[Preload] React hook injected successfully via documentElement.');
-    } else {
-      const observer = new MutationObserver(() => {
-        if (document.documentElement) {
-          const script = document.createElement('script');
-          script.textContent = scriptContent;
-          document.documentElement.appendChild(script);
-          script.remove();
-          console.log('[Preload] React hook injected successfully via MutationObserver.');
-          observer.disconnect();
-        }
-      });
-      observer.observe(document, { childList: true, subtree: true });
+    try {
+      require('electron').webFrame.executeJavaScriptInIsolatedWorld(0, [{ code: scriptContent }]);
+      console.log('[Preload] React hook injected successfully via webFrame.');
+    } catch (err) {
+      console.error('[Preload] webFrame injection failed:', err);
+      if (document.documentElement) {
+        const script = document.createElement('script');
+        script.textContent = scriptContent;
+        document.documentElement.appendChild(script);
+        script.remove();
+      } else {
+        const observer = new MutationObserver(() => {
+          if (document.documentElement) {
+            const script = document.createElement('script');
+            script.textContent = scriptContent;
+            document.documentElement.appendChild(script);
+            script.remove();
+            observer.disconnect();
+          }
+        });
+        observer.observe(document, { childList: true, subtree: true });
+      }
     }
   };
 
